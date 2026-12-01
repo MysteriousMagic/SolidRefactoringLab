@@ -1,0 +1,32 @@
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.exe
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.deps.json
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.runtimeconfig.json
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.runtimeconfig.dev.json
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.dll
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.pdb
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.AssemblyInfoInputs.cache
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.AssemblyInfo.cs
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.csproj.CoreCompileInputs.cache
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.dll
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\obj\Debug\net11.0\refint\SolidRefactoringLab.dll
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.pdb
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.genruntimeconfig.cache
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\obj\Debug\net11.0\ref\SolidRefactoringLab.dll
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\New folder\SolidRefactoringLab\obj\Debug\net11.0\SolidRef.F1B170A9.Up2Date
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.exe
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.deps.json
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.runtimeconfig.json
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.runtimeconfig.dev.json
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.dll
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\bin\Debug\net11.0\SolidRefactoringLab.pdb
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.AssemblyInfoInputs.cache
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.AssemblyInfo.cs
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.csproj.CoreCompileInputs.cache
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.dll
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\obj\Debug\net11.0\refint\SolidRefactoringLab.dll
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.pdb
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\obj\Debug\net11.0\SolidRefactoringLab.genruntimeconfig.cache
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\obj\Debug\net11.0\ref\SolidRefactoringLab.dll
+C:\Users\Jenric\OneDrive\Documents\CODING\AppDev\New folder\Refactoring\SolidRefactoringLab\obj\Debug\net11.0\SolidRef.F1B170A9.Up2Date
